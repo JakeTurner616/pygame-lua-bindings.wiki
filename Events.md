@@ -124,3 +124,14 @@ Create a new event object. Equivalent to `pygame.event.Event(eventtype, dict)`.
 #***Parameters:***:
 - `eventtype`: The type of event to create.
 - `dict`: Dictionary of attributes for the event.
+
+# Event constants
+
+### Event Constants:
+- `MOUSEBUTTONDOWN`: Mouse button down event
+- `MOUSEBUTTONUP`: Mouse button up event
+- `MOUSEMOTION`: Mouse motion event
+- `QUIT`: Quit event
+- `VIDEORESIZE`: Video resize event
+- `KEYDOWN`: Key down event
+- `KEYUP`: Key up event
