@@ -1,5 +1,3 @@
-# Font Module Functions
-
 ## init_font_module()
 
 Initialize the Pygame font module.
