@@ -2,7 +2,7 @@
 
 ## hex_to_rgb(hex_color)
 
-Convert a hexadecimal color or common color name to an RGB tuple.
+Converts a hexadecimal color or common color name to an RGB tuple.
 
 ### Parameters:
 - `hex_color`: The color in hexadecimal format, either as a string or integer, or a common color name.
@@ -15,7 +15,7 @@ A tuple representing the RGB color.
 
 ## color(r, g, b, a=255)
 
-Create a color with the specified RGB and alpha values.
+Creates a color with the specified RGB and alpha values.
 
 ### Parameters:
 - `r`: The red component of the color (0-255).
