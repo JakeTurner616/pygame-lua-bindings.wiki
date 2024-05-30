@@ -1,291 +1,195 @@
-# Display Functions
+## draw_text(surface, x, y, text, font_name, font_size, hex_color)
+
+Draw text on the given surface at the specified coordinates.
 
-# Pygame Display Functions
+***Parameters:***:
+- `surface`: The surface to draw the text on.
+- `x`: The x-coordinate for the text position.
+- `y`: The y-coordinate for the text position.
+- `text`: The text string to draw.
+- `font_name`: The name of the font to use.
+- `font_size`: The size of the font.
+- `hex_color`: The color of the text in hexadecimal format or as a string: `"red"`.
 
-## init_display()
+***Returns:***:
+The rectangle area of the rendered text.
 
-Initialize the Pygame display module.
+***Maps to:***:
+- `pygame.font.SysFont`: This function creates a font object with the specified font name and size.
+- `pygame.Surface.blit`: This method blits the rendered text surface onto the target surface.
 
-### Maps to:
-- `pygame.display.init()`: This function initializes the Pygame display module.
+## draw_circle(surface, hex_color, center, radius, width=0, draw_top_right=False, draw_top_left=False, draw_bottom_left=False, draw_bottom_right=False)
 
-## quit_display()
+Draw a circle on the given surface.
 
-Quit the Pygame display module.
+***Parameters:***:
+- `surface`: The surface to draw the circle on.
+- `hex_color`: The color of the circle in hexadecimal format.
+- `center`: The center point of the circle as a tuple `(x, y)`.
+- `radius`: The radius of the circle.
+- `width`: The thickness of the circle's border. 0 for filled circle.
+- `draw_top_right`: Flag to draw only the top-right quarter.
+- `draw_top_left`: Flag to draw only the top-left quarter.
+- `draw_bottom_left`: Flag to draw only the bottom-left quarter.
+- `draw_bottom_right`: Flag to draw only the bottom-right quarter.
 
-### Maps to:
-- `pygame.display.quit()`: This function quits the Pygame display module.
+***Returns:***:
+The rectangle area of the drawn circle.
 
-## get_display_init()
+***Maps to:***:
+- `pygame.draw.circle`: This function draws a circle onto a surface.
 
-Check if the display module is initialized.
+## draw_rectangle(surface, x, y, width, height, hex_color, line_width=0, border_radius=0, border_top_left_radius=-1, border_top_right_radius=-1, border_bottom_left_radius=-1, border_bottom_right_radius=-1)
 
-### Returns:
-- `bool`: True if the display module is initialized, False otherwise.
+Draw a rectangle on the given surface at the specified coordinates.
 
-### Maps to:
-- `pygame.display.get_init()`: This function checks if the Pygame display module is initialized.
+***Parameters:***:
+- `surface`: The surface to draw the rectangle on.
+- `x`: The x-coordinate for the rectangle's top-left corner.
+- `y`: The y-coordinate for the rectangle's top-left corner.
+- `width`: The width of the rectangle.
+- `height`: The height of the rectangle.
+- `hex_color`: The color of the rectangle in hexadecimal format.
+- `line_width`: The thickness of the rectangle's border. 0 for filled rectangle.
+- `border_radius`: The radius of the rectangle's corners.
+- `border_top_left_radius`: The radius of the top-left corner.
+- `border_top_right_radius`: The radius of the top-right corner.
+- `border_bottom_left_radius`: The radius of the bottom-left corner.
+- `border_bottom_right_radius`: The radius of the bottom-right corner.
 
-## set_display_mode(width, height, flags=0, depth=0)
+***Returns:***:
+The rectangle area of the drawn rectangle.
 
-Set the display mode for the Pygame window.
+***Maps to:***:
+- `pygame.Rect`: This function creates a rectangle object with the specified position and dimensions.
+- `pygame.draw.rect`: This function draws a rectangle onto a surface.
 
-### Parameters:
-- `width`: The width of the window in pixels.
-- `height`: The height of the window in pixels.
-- `flags`: Optional flags for the display mode.
-- `depth`: Optional color depth for the display mode.
+## draw_ellipse(surface, hex_color, rect, line_width=0)
 
-### Returns:
-- `Surface`: The Pygame surface representing the display.
+Draw an ellipse inside the given rectangle area on the specified surface.
 
-### Maps to:
-- `pygame.display.set_mode((width, height), flags, depth)`: This function sets the display mode for the Pygame window.
+***Parameters:***:
+- `surface`: The surface to draw the ellipse on.
+- `hex_color`: The color of the ellipse in hexadecimal format.
+- `rect`: The rectangle defining the bounds of the ellipse.
+- `line_width`: The thickness of the ellipse's border. 0 for filled ellipse.
 
-## get_display_surface()
+***Returns:***:
+The rectangle area of the drawn ellipse.
 
-Get the Pygame surface associated with the display.
+***Maps to:***:
+- `pygame.draw.ellipse`: This function draws an ellipse onto a surface.
 
-### Returns:
-- `Surface`: The Pygame surface associated with the display.
+## draw_arc(surface, hex_color, rect, start_angle, stop_angle, line_width=1)
 
-### Maps to:
-- `pygame.display.get_surface()`: This function returns the Pygame surface associated with the display.
+Draw an elliptical arc inside the given rectangle area on the specified surface.
 
-## flip_display()
+***Parameters:***:
+- `surface`: The surface to draw the arc on.
+- `hex_color`: The color of the arc in hexadecimal format.
+- `rect`: The rectangle defining the bounds of the arc.
+- `start_angle`: The starting angle of the arc in radians.
+- `stop_angle`: The stopping angle of the arc in radians.
+- `line_width`: The thickness of the arc's border.
 
-Update the full display surface to the screen.
+***Returns:***:
+The rectangle area of the drawn arc.
 
-### Maps to:
-- `pygame.display.flip()`: This function updates the full display surface to the screen.
+***Maps to:***:
+- `pygame.draw.arc`: This function draws an arc onto a surface.
 
-## update_display(rects=None)
+## draw_line(surface, hex_color, start_pos, end_pos, line_width=1)
 
-Update portions of the screen for the display surface.
+Draw a straight line on the given surface between two points.
 
-### Parameters:
-- `rects`: Optional list of rectangles to update.
+***Parameters:***:
+- `surface`: The surface to draw the line on.
+- `hex_color`: The color of the line in hexadecimal format.
+- `start_pos`: The starting position of the line `(x, y)`.
+- `end_pos`: The ending position of the line `(x, y)`.
+- `line_width`: The thickness of the line.
 
-### Maps to:
-- `pygame.display.update(rects)`: This function updates portions of the screen for the display surface.
+***Returns:***:
+The rectangle area of the drawn line.
 
-## get_display_driver()
+***Maps to:***:
+- `pygame.draw.line`: This function draws a line onto a surface.
 
-Get the name of the video driver used for the display.
+## draw_lines(surface, hex_color, closed, points, line_width=1)
 
-### Returns:
-- `str`: The name of the video driver used for the display.
+Draw multiple connected lines on the given surface.
 
-### Maps to:
-- `pygame.display.get_driver()`: This function returns the name of the video driver used for the display.
+***Parameters:***:
+- `surface`: The surface to draw the lines on.
+- `hex_color`: The color of the lines in hexadecimal format.
+- `closed`: Whether the lines should form a closed shape.
+- `points`: A list of points `(x, y)` to connect with lines.
+- `line_width`: The thickness of the lines.
 
-## get_display_info()
+***Returns:***:
+The rectangle area of the drawn lines.
 
-Get information about the display hardware.
+***Maps to:***:
+- `pygame.draw.lines`: This function draws connected lines onto a surface.
 
-### Returns:
-- `DisplayInfo`: An object containing information about the display hardware.
+## draw_aaline(surface, hex_color, start_pos, end_pos, blend=1)
 
-### Maps to:
-- `pygame.display.Info()`: This function returns information about the display hardware.
+Draw an anti-aliased line on the given surface between two points.
 
-## get_wm_info()
+***Parameters:***:
+- `surface`: The surface to draw the line on.
+- `hex_color`: The color of the line in hexadecimal format.
+- `start_pos`: The starting position of the line `(x, y)`.
+- `end_pos`: The ending position of the line `(x, y)`.
+- `blend`: Whether to blend the colors.
 
-Get window manager information for the display.
+***Returns:***:
+The rectangle area of the drawn line.
 
-### Returns:
-- `dict`: A dictionary containing window manager information for the display.
+***Maps to:***:
+- `pygame.draw.aaline`: This function draws an anti-aliased line onto a surface.
 
-### Maps to:
-- `pygame.display.get_wm_info()`: This function returns window manager information for the display.
+## draw_aalines(surface, hex_color, closed, points, blend=1)
 
-## get_desktop_sizes()
+Draw multiple connected anti-aliased lines on the given surface.
 
-Get the sizes of all the desktop displays.
+***Parameters:***:
+- `surface`: The surface to draw the lines on.
+- `hex_color`: The color of the lines in hexadecimal format.
+- `closed`: Whether the lines should form a closed shape.
+- `points`: A list of points `(x, y)` to connect with lines.
+- `blend`: Whether to blend the colors.
 
-### Returns:
-- `list`: A list containing the sizes of all the desktop displays.
+***Returns:***:
+The rectangle area of the drawn lines.
 
-### Maps to:
-- `pygame.display.get_desktop_sizes()`: This function returns the sizes of all the desktop displays.
+***Maps to:***:
+- `pygame.draw.aalines`: This function draws connected anti-aliased lines onto a surface.
 
-## list_modes(depth=0, flags=pygame.FULLSCREEN)
+## draw_polygon(surface, hex_color, points, width=0)
 
-Get a list of available display modes.
+Draw a polygon on the given surface.
 
-### Parameters:
-- `depth`: Optional color depth for the display modes.
-- `flags`: Optional flags for the display modes.
+***Parameters:***:
+- `surface`: The surface to draw the polygon on.
+- `hex_color`: The color of the polygon in hexadecimal format.
+- `points`: A list of points `(x, y)` to form the vertices of the polygon.
+- `width`: The thickness of the polygon's border. 0 for filled polygon.
 
-### Returns:
-- `list`: A list of available display modes.
+***Returns:***:
+The rectangle area of the drawn polygon.
 
-### Maps to:
-- `pygame.display.list_modes(depth, flags)`: This function returns a list of available display modes.
+***Maps to:***:
+- `pygame.draw.polygon`: This function draws a polygon onto a surface.
 
-## mode_ok(width, height, flags=0, depth=0)
+## clear_canvas(surface)
 
-Check if a specific display mode is supported.
+Clear the canvas by filling it with black.
 
-### Parameters:
-- `width`: The width of the display mode in pixels.
-- `height`: The height of the display mode in pixels.
-- `flags`: Optional flags for the display mode.
-- `depth`: Optional color depth for the display mode.
+***Parameters:***:
+- `surface`: The surface to clear.
 
-### Returns:
-- `bool`: True if the display mode is supported, False otherwise.
+***Maps to:***:
+- `pygame.Surface.fill`: This method fills the entire surface with the specified color.
 
-### Maps to:
-- `pygame.display.mode_ok((width, height), flags, depth)`: This function checks if a specific display mode is supported.
-
-## gl_get_attribute(attr)
-
-Get the value of an OpenGL display attribute.
-
-### Parameters:
-- `attr`: The attribute to get.
-
-### Returns:
-- `int`: The value of the OpenGL display attribute.
-
-### Maps to:
-- `pygame.display.gl_get_attribute(attr)`: This function gets the value of an OpenGL display attribute.
-
-## gl_set_attribute(attr, value)
-
-Set the value of an OpenGL display attribute.
-
-### Parameters:
-- `attr`: The attribute to set.
-- `value`: The value to set.
-
-### Maps to:
-- `pygame.display.gl_set_attribute(attr, value)`: This function sets the value of an OpenGL display attribute.
-
-## get_display_active()
-
-Check if the display is active.
-
-### Returns:
-- `bool`: True if the display is active, False otherwise.
-
-### Maps to:
-- `pygame.display.get_active()`: This function checks if the display is active.
-
-## iconify_display()
-
-Iconify (minimize) the display window.
-
-### Maps to:
-- `pygame.display.iconify()`: This function iconifies (minimizes) the display window.
-
-## toggle_fullscreen_display()
-
-Toggle the display between fullscreen and windowed mode.
-
-### Maps to:
-- `pygame.display.toggle_fullscreen()`: This function toggles the display between fullscreen and windowed mode.
-
-## set_gamma_display(value)
-
-Set the gamma value for the display.
-
-### Parameters:
-- `value`: The gamma value to set.
-
-### Maps to:
-- `pygame.display.set_gamma(value)`: This function sets the gamma value for the display.
-
-## set_gamma_ramp_display(r, g, b)
-
-Set the gamma ramp for the display.
-
-### Parameters:
-- `r`: The red gamma ramp.
-- `g`: The green gamma ramp.
-- `b`: The blue gamma ramp.
-
-### Maps to:
-- `pygame.display.set_gamma_ramp(r, g, b)`: This function sets the gamma ramp for the display.
-
-## set_display_icon(surface)
-
-Set the icon for the display window.
-
-### Parameters:
-- `surface`: The Pygame surface to use as the icon.
-
-### Maps to:
-- `pygame.display.set_icon(surface)`: This function sets the icon for the display window.
-
-## set_display_caption(title, icontitle="")
-
-Set the title and icon title for the display window.
-
-### Parameters:
-- `title`: The title of the display window.
-- `icontitle`: The title of the icon (optional).
-
-### Maps to:
-- `pygame.display.set_caption(title, icontitle)`: This function sets the title and icon title for the display window.
-
-## get_display_caption()
-
-Get the title and icon title for the display window.
-
-### Returns:
-- `tuple`: A tuple containing the title and icon title for the display window.
-
-### Maps to:
-- `pygame.display.get_caption()`: This function gets the title and icon title for the display window.
-
-## set_display_palette(palette)
-
-Set the palette for the display.
-
-### Parameters:
-- `palette`: The palette to set.
-
-### Maps to:
-- `pygame.display.set_palette(palette)`: This function sets the palette for the display.
-
-## get_num_displays()
-
-Get the number of attached displays.
-
-### Returns:
-- `int`: The number of attached displays.
-
-### Maps to:
-- `pygame.display.get_num_displays()`: This function gets the number of attached displays.
-
-## get_window_size()
-
-Get the size of the display window.
-
-### Returns:
-- `tuple`: A tuple containing the width and height of the display window.
-
-### Maps to:
-- `pygame.display.get_window_size()`: This function gets the size of the display window.
-
-## get_allow_screensaver()
-
-Check if the screensaver is allowed.
-
-### Returns:
-- `bool`: True if the screensaver is allowed, False otherwise.
-
-### Maps to:
-- `pygame.display.get_allow_screensaver()`: This function checks if the screensaver is allowed.
-
-## set_allow_screensaver(allow)
-
-Set whether the screensaver is allowed.
-
-### Parameters:
-- `allow`: True to allow the screensaver, False to prevent it.
-
-### Maps to:
-- `pygame.display.set_allow_screensaver(allow)`: This function sets whether the screensaver is allowed.
+# Python to Lua Bindings Documentation for Event Handling
