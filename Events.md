@@ -63,8 +63,6 @@ Get the name of an event given its ID. Equivalent to `pygame.event.event_name(ev
 #***Parameters:***:
 - `event_id`: The ID of the event.
 
-# Other Event System Functions
-
 ### set_blocked(eventtype)
 
 Block a certain type of event. Equivalent to `pygame.event.set_blocked(eventtype)`.
