@@ -35,3 +35,26 @@ None.
 
 ***Maps to***:
 - `time.sleep(seconds)`: Delays execution for the specified number of seconds.
+
+## version()
+
+Return the version of the Pygame library.
+
+***Usage in Lua:***
+```lua
+pygame_version = version()
+print(pygame_version)
+```
+***Maps to:***
+
+- `pygame.version.ver`: This attribute retrieves the version of the Pygame library.
+
+get_sdl_version()
+
+Return the version of the SDL library that Pygame uses.
+
+***Usage in Lua:***
+```lua
+pygame_sdl_version = get_sdl_version()
+print(pygame_sdl_version)
+```
