@@ -109,3 +109,83 @@ Set the rectangle where text input will be captured.
 
 ***Maps to***:
 - `pygame.key.set_text_input_rect(rect)`: This function sets the rectangle where text input will be captured.
+
+# Key constants
+### Key Constants:
+- `K_BACKSPACE`: Backspace key
+- `K_TAB`: Tab key
+- `K_CLEAR`: Clear key
+- `K_RETURN`: Return key
+- `K_PAUSE`: Pause key
+- `K_ESCAPE`: Escape key
+- `K_SPACE`: Space key
+- `K_EXCLAIM`: Exclaim (!) key
+- `K_QUOTEDBL`: Double quote (") key
+- `K_HASH`: Hash (#) key
+- `K_DOLLAR`: Dollar ($) key
+- `K_AMPERSAND`: Ampersand (&) key
+- `K_QUOTE`: Quote (') key
+- `K_LEFTPAREN`: Left parenthesis (() key
+- `K_RIGHTPAREN`: Right parenthesis ()) key
+- `K_ASTERISK`: Asterisk (*) key
+- `K_PLUS`: Plus (+) key
+- `K_COMMA`: Comma (,) key
+- `K_MINUS`: Minus (-) key
+- `K_PERIOD`: Period (.) key
+- `K_SLASH`: Forward slash (/) key
+- `K_0` to `K_9`: Numeric keys 0 to 9
+- `K_COLON`: Colon (:) key
+- `K_SEMICOLON`: Semicolon (;) key
+- `K_LESS`: Less than (<) key
+- `K_EQUALS`: Equals (=) key
+- `K_GREATER`: Greater than (>) key
+- `K_QUESTION`: Question mark (?) key
+- `K_AT`: At (@) key
+- `K_LEFTBRACKET`: Left bracket ([) key
+- `K_BACKSLASH`: Backslash (\) key
+- `K_RIGHTBRACKET`: Right bracket (]) key
+- `K_CARET`: Caret (^) key
+- `K_UNDERSCORE`: Underscore (_) key
+- `K_BACKQUOTE`: Backquote (`) key
+- `K_a` to `K_z`: Alphabetic keys a to z
+- `K_DELETE`: Delete key
+- `K_KP0` to `K_KP9`: Numeric keypad keys 0 to 9
+- `K_KP_PERIOD`: Keypad period (.) key
+- `K_KP_DIVIDE`: Keypad divide (/) key
+- `K_KP_MULTIPLY`: Keypad multiply (*) key
+- `K_KP_MINUS`: Keypad minus (-) key
+- `K_KP_PLUS`: Keypad plus (+) key
+- `K_KP_ENTER`: Keypad enter key
+- `K_KP_EQUALS`: Keypad equals (=) key
+- `K_UP`: Up arrow key
+- `K_DOWN`: Down arrow key
+- `K_RIGHT`: Right arrow key
+- `K_LEFT`: Left arrow key
+- `K_INSERT`: Insert key
+- `K_HOME`: Home key
+- `K_END`: End key
+- `K_PAGEUP`: Page up key
+- `K_PAGEDOWN`: Page down key
+- `K_F1` to `K_F15`: Function keys F1 to F15
+- `K_NUMLOCK`: Num Lock key
+- `K_CAPSLOCK`: Caps Lock key
+- `K_SCROLLOCK`: Scroll Lock key
+- `K_RSHIFT`: Right Shift key
+- `K_LSHIFT`: Left Shift key
+- `K_RCTRL`: Right Control key
+- `K_LCTRL`: Left Control key
+- `K_RALT`: Right Alt key
+- `K_LALT`: Left Alt key
+- `K_RMETA`: Right Meta key
+- `K_LMETA`: Left Meta key
+- `K_LSUPER`: Left Super key
+- `K_RSUPER`: Right Super key
+- `K_MODE`: Mode key
+- `K_HELP`: Help key
+- `K_PRINT`: Print key
+- `K_SYSREQ`: SysReq key
+- `K_BREAK`: Break key
+- `K_MENU`: Menu key
+- `K_POWER`: Power key
+- `K_EURO`: Euro key
+- `K_AC_BACK`: AC Back key
