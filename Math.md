@@ -58,7 +58,7 @@ A 3D vector object.
 ***Maps to***:
 - `pygame.math.Vector3`: This function creates a 3D vector.
 
-### get_pi()
+## get_pi()
 
 Return the value of pi.
 
@@ -71,7 +71,7 @@ The value of pi.
 ***Maps to***:
 - `pi`: The mathematical constant pi.
 
-### get_sin(x)
+## get_sin(x)
 
 Return the sine of x (measured in radians).
 
@@ -84,7 +84,7 @@ The sine of x.
 ***Maps to***:
 - `sin(x)`: Sine function in Python's math module.
 
-### get_cos(x)
+## get_cos(x)
 
 Return the cosine of x (measured in radians).
 
@@ -97,7 +97,7 @@ The cosine of x.
 ***Maps to***:
 - `cos(x)`: Cosine function in Python's math module.
 
-### get_tan(x)
+## get_tan(x)
 
 Return the tangent of x (measured in radians).
 
@@ -110,7 +110,7 @@ The tangent of x.
 ***Maps to***:
 - `tan(x)`: Tangent function in Python's math module.
 
-### get_asin(x)
+## get_asin(x)
 
 Return the arc sine of x, in radians.
 
@@ -123,7 +123,7 @@ The arc sine of x.
 ***Maps to***:
 - `asin(x)`: Arc sine function in Python's math module.
 
-### get_acos(x)
+## get_acos(x)
 
 Return the arc cosine of x, in radians.
 
@@ -136,7 +136,7 @@ The arc cosine of x.
 ***Maps to***:
 - `acos(x)`: Arc cosine function in Python's math module.
 
-### get_atan(x)
+## get_atan(x)
 
 Return the arc tangent of x, in radians.
 
@@ -149,7 +149,7 @@ The arc tangent of x.
 ***Maps to***:
 - `atan(x)`: Arc tangent function in Python's math module.
 
-### get_atan2(y, x)
+## get_atan2(y, x)
 
 Return atan(y / x), in radians. The result is between -pi and pi.
 
@@ -163,7 +163,7 @@ The arc tangent of y / x.
 ***Maps to***:
 - `atan2(y, x)`: Two-argument arc tangent function in Python's math module.
 
-### get_exp(x)
+## get_exp(x)
 
 Return e raised to the power of x.
 
@@ -176,7 +176,7 @@ The value of e raised to the power of x.
 ***Maps to***:
 - `exp(x)`: Exponential function in Python's math module.
 
-### get_log(x, base=None)
+## get_log(x, base=None)
 
 Return the logarithm of x to the given base. If the base is not specified, returns the natural logarithm (base e) of x.
 
@@ -190,7 +190,7 @@ The logarithm of x to the given base.
 ***Maps to***:
 - `log(x, base)`: Logarithm function in Python's math module.
 
-### get_log10(x)
+## get_log10(x)
 
 Return the base-10 logarithm of x.
 
@@ -203,7 +203,7 @@ The base-10 logarithm of x.
 ***Maps to***:
 - `log10(x)`: Base-10 logarithm function in Python's math module.
 
-### get_pow(x, y)
+## get_pow(x, y)
 
 Return x raised to the power of y.
 
@@ -217,7 +217,7 @@ x raised to the power of y.
 ***Maps to***:
 - `pow(x, y)`: Power function in Python's math module.
 
-### get_sqrt(x)
+## get_sqrt(x)
 
 Return the square root of x.
 
@@ -230,7 +230,7 @@ The square root of x.
 ***Maps to***:
 - `sqrt(x)`: Square root function in Python's math module.
 
-### get_ceil(x)
+## get_ceil(x)
 
 Return the ceiling of x as an Integral.
 
@@ -243,7 +243,7 @@ The smallest integer greater than or equal to x.
 ***Maps to***:
 - `ceil(x)`: Ceiling function in Python's math module.
 
-### get_floor(x)
+## get_floor(x)
 
 Return the floor of x as an Integral.
 
@@ -256,7 +256,7 @@ The largest integer less than or equal to x.
 ***Maps to***:
 - `floor(x)`: Floor function in Python's math module.
 
-### get_fabs(x)
+## get_fabs(x)
 
 Return the absolute value of x.
 
