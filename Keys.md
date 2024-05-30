@@ -111,7 +111,7 @@ Set the rectangle where text input will be captured.
 - `pygame.key.set_text_input_rect(rect)`: This function sets the rectangle where text input will be captured.
 
 # Key constants
-### Key Constants:
+
 - `K_BACKSPACE`: Backspace key
 - `K_TAB`: Tab key
 - `K_CLEAR`: Clear key
