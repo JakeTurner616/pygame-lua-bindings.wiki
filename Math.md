@@ -65,7 +65,7 @@ Return the value of pi.
 ***Parameters***:
 None.
 
-### Returns:
+***Returns***:
 The value of pi.
 
 ***Maps to***:
@@ -78,7 +78,7 @@ Return the sine of x (measured in radians).
 ***Parameters***:
 - `x`: Angle in radians.
 
-### Returns:
+***Returns***:
 The sine of x.
 
 ***Maps to***:
@@ -91,7 +91,7 @@ Return the cosine of x (measured in radians).
 ***Parameters***:
 - `x`: Angle in radians.
 
-### Returns:
+***Returns***:
 The cosine of x.
 
 ***Maps to***:
@@ -104,7 +104,7 @@ Return the tangent of x (measured in radians).
 ***Parameters***:
 - `x`: Angle in radians.
 
-### Returns:
+***Returns***:
 The tangent of x.
 
 ***Maps to***:
@@ -117,7 +117,7 @@ Return the arc sine of x, in radians.
 ***Parameters***:
 - `x`: Value whose arc sine is to be calculated.
 
-### Returns:
+***Returns***:
 The arc sine of x.
 
 ***Maps to***:
@@ -130,7 +130,7 @@ Return the arc cosine of x, in radians.
 ***Parameters***:
 - `x`: Value whose arc cosine is to be calculated.
 
-### Returns:
+***Returns***:
 The arc cosine of x.
 
 ***Maps to***:
@@ -143,7 +143,7 @@ Return the arc tangent of x, in radians.
 ***Parameters***:
 - `x`: Value whose arc tangent is to be calculated.
 
-### Returns:
+***Returns***:
 The arc tangent of x.
 
 ***Maps to***:
@@ -157,7 +157,7 @@ Return atan(y / x), in radians. The result is between -pi and pi.
 - `y`: Numerator.
 - `x`: Denominator.
 
-### Returns:
+***Returns***:
 The arc tangent of y / x.
 
 ***Maps to***:
@@ -170,7 +170,7 @@ Return e raised to the power of x.
 ***Parameters***:
 - `x`: Exponent.
 
-### Returns:
+***Returns***:
 The value of e raised to the power of x.
 
 ***Maps to***:
@@ -184,7 +184,7 @@ Return the logarithm of x to the given base. If the base is not specified, retur
 - `x`: Number.
 - `base`: Base of the logarithm. If not specified, defaults to natural logarithm.
 
-### Returns:
+***Returns***:
 The logarithm of x to the given base.
 
 ***Maps to***:
@@ -197,7 +197,7 @@ Return the base-10 logarithm of x.
 ***Parameters***:
 - `x`: Number.
 
-### Returns:
+***Returns***:
 The base-10 logarithm of x.
 
 ***Maps to***:
@@ -211,7 +211,7 @@ Return x raised to the power of y.
 - `x`: Base.
 - `y`: Exponent.
 
-### Returns:
+***Returns***:
 x raised to the power of y.
 
 ***Maps to***:
@@ -224,7 +224,7 @@ Return the square root of x.
 ***Parameters***:
 - `x`: Number.
 
-### Returns:
+***Returns***:
 The square root of x.
 
 ***Maps to***:
@@ -237,7 +237,7 @@ Return the ceiling of x as an Integral.
 ***Parameters***:
 - `x`: Number.
 
-### Returns:
+***Returns***:
 The smallest integer greater than or equal to x.
 
 ***Maps to***:
@@ -250,7 +250,7 @@ Return the floor of x as an Integral.
 ***Parameters***:
 - `x`: Number.
 
-### Returns:
+***Returns***:
 The largest integer less than or equal to x.
 
 ***Maps to***:
@@ -263,7 +263,7 @@ Return the absolute value of x.
 ***Parameters***:
 - `x`: Number.
 
-### Returns:
+***Returns***:
 The absolute value of x.
 
 ***Maps to***:
