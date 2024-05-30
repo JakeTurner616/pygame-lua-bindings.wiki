@@ -1,5 +1,3 @@
-## Clock
-
 A class for managing time-related operations.
 
 ### Methods:
