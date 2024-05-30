@@ -17,8 +17,6 @@ Set the flag to enable or disable event handling.
 
 Handle Pygame events by calling registered Lua event handlers. This function should be called regularly to process events and keep the UI responsive.
 
-# Event Retrieval Functions
-
 ### get_event()
 
 Get a single event from the event queue. Equivalent to `pygame.event.get()` but returns a single event.
