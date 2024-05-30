@@ -49,7 +49,7 @@ print(pygame_version)
 
 - `pygame.version.ver`: This attribute retrieves the version of the Pygame library.
 
-get_sdl_version()
+## get_sdl_version()
 
 Return the version of the SDL library that Pygame uses.
 
