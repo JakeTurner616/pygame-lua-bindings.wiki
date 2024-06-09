@@ -1,5 +1,3 @@
-# Display Functions
-
 # Pygame Display Functions
 
 ## init_display()
