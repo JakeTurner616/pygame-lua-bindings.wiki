@@ -1,42 +1,33 @@
 A class for managing time-related operations.
 
-### Methods:
+## Color Utility Functions
 
-### __init__()
-Constructor method to initialize the Clock object.
-
-### tick(framerate=0)
-Update the clock.
+### hex_to_rgb(hex_color)
+Convert a hexadecimal color or common color name to an RGB tuple.
 
 ***Parameters***:
-- `framerate`: Frame rate to cap.
+- `hex_color`: The color in hexadecimal format, either as a string or integer, or a common color name.
 
 ***Returns***:
-Number of milliseconds passed since the last call.
+A tuple representing the RGB color.
 
-### tick_busy_loop(framerate=0)
-Update the clock using a busy loop.
+***Raises***:
+- `ValueError`: If `hex_color` is `None` or not a valid color format.
+
+### color(r, g, b, a=255)
+Create a color with the specified RGB and alpha values.
 
 ***Parameters***:
-- `framerate`: Frame rate to cap.
+- `r`: The red component of the color (0-255).
+- `g`: The green component of the color (0-255).
+- `b`: The blue component of the color (0-255).
+- `a`: The alpha component of the color (0-255). Default is 255 (opaque).
 
 ***Returns***:
-Number of milliseconds passed since the last call.
+A tuple representing the RGBA color.
 
-### get_time()
-Get the time used in the previous tick.
-
-***Returns***:
-Number of milliseconds.
-
-### get_rawtime()
-Get the actual time used in the previous tick.
+### THECOLORS()
+Returns a Lua table of color names and their RGB values.
 
 ***Returns***:
-Number of milliseconds.
-
-### get_fps()
-Compute the clock framerate.
-
-***Returns***:
-Frames per second.
+A dictionary where keys are color names and values are tuples representing RGBA colors.
