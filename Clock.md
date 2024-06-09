@@ -1,6 +1,4 @@
-A class for managing time-related operations.
-
-## Color Utility Functions
+# Pygame color Utility Functions
 
 ### hex_to_rgb(hex_color)
 Convert a hexadecimal color or common color name to an RGB tuple.
