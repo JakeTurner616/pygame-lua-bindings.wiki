@@ -1,5 +1,3 @@
-# Pygame Key and Event Constants
-
 ## Pygame Key Constants
 
 A dictionary mapping Pygame key constants to their respective values.
