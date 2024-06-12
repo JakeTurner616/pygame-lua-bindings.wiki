@@ -1,4 +1,4 @@
-# pygame mouse functions
+# Pygame mouse functions
 
 ## get_mouse_pressed(num_buttons=3)
 Get the state of the mouse buttons.
