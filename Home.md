@@ -130,7 +130,7 @@ Clear the canvas to ensure there is nothing left over from previous drawings.
 Draw the text "Hello, Pygame!" in blue at the specified coordinates (50, 50).
 Update the display to show the drawn text.
 
-Example 2: Moving a Shape
+## Example 2: Moving a Shape
 Next, we'll create a program that moves a shape around the screen using keyboard input.
 
 ```lua
@@ -173,7 +173,7 @@ Register the event handler for keydown events to call handle_keys.
 Register the draw_shape function to be called for drawing each frame.
 Start the main loop to continuously update and draw the shape.
 
-Example 3: Bouncing Ball
+## Example 3: Bouncing Ball
 Now, let's create an animated bouncing ball that reacts to the edges of the window.
 ```lua
 -- Clear the screen and draw initial shapes
@@ -249,7 +249,7 @@ Define a function draw to clear the canvas and draw the ball at its current posi
 Register the update_position and draw functions to be called from Python.
 Start the main loop to continuously update and draw the ball.
 
-Example 4: Snake Game
+## Example 4: Snake Game
 We'll now create a classic Snake game. This example will introduce you to handling more complex game logic and using multiple objects.
 ```lua
 -- Game constants
