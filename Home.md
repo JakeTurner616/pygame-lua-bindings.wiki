@@ -18,7 +18,6 @@ To get started, you'll need to set up your environment to run Lua scripts with P
 
 ## Understanding the mainloop and event system
 The main loop and event handling are fundamental to game development, and pygame is no different. Ensuring the game remains interactive and responsive is a crucial job of the mainloop and event handlers and are difficult to maintain for quick prototyping pygame code as this task is left to the programmer. Using Pygame with Lua can potentially offer a simplified and streamlined way to handle these processes compared to traditional Python implementations. This wiki highlights these differences and demonstrates the ease of use with Lua.
-Main Loop and Event Handling
 
 In a standard Pygame application written in Python, the main loop handles event processing, updating the game state, and rendering:
 
@@ -100,7 +99,7 @@ while running do
 end
 ```
 
-Explanation
+Explanation:
 
 The register_event_handler function is used to bind specific functions to handle events like on_keydown. This makes it easy to manage and extend event handling.
 The handle_events function processes events using the registered handlers, simplifying the event loop.
@@ -123,7 +122,6 @@ draw_text(50, 50, "Hello, Pygame!", "Arial", 30, 0x0000FF)
 -- Update display
 flip_display()
 ```
-Explanation:
 In this script, we:
 
 Clear the canvas to ensure there is nothing left over from previous drawings.
@@ -163,8 +161,8 @@ register_function("draw", draw_shape)
 
 -- Start the main loop
 start_main_loop()
-Explanation:
 In this script, we:
+```
 
 Initialize the position of the shape at (100, 100).
 Define a function handle_keys to handle keyboard input and update the position of the shape accordingly.
@@ -234,7 +232,6 @@ register_function("draw", draw)
 -- Start the main loop
 start_main_loop()
 ```
-Explanation:
 In this script, we:
 
 Initialize the position, angle, and speed of the ball.
