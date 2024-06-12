@@ -161,8 +161,8 @@ register_function("draw", draw_shape)
 
 -- Start the main loop
 start_main_loop()
-In this script, we:
 ```
+In this script, we:
 
 Initialize the position of the shape at (100, 100).
 Define a function handle_keys to handle keyboard input and update the position of the shape accordingly.
