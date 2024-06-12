@@ -305,3 +305,12 @@ function process_events()
     end
 end
 ```
+In this script, we:
+
+Trigger Event Registration: The register_event_handler function binds the provided function to the 'on_keydown' event. This means the function will be called whenever a key is pressed.
+
+Create Input Locking: The input_locked variable ensures that input is only processed once per update cycle, preventing multiple direction changes in a single frame.
+
+Define Key Mapping: The key_map table maps key codes to direction vectors. For example, pressing the right arrow key (K_RIGHT) sets the direction to {1, 0}.
+
+Define Direction Changes: The function checks if the new direction is not directly opposite to the current direction to prevent the snake from reversing. If valid, it updates the direction and locks the input until the next update.
